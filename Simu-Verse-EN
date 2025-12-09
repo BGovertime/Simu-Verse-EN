@@ -1,0 +1,107 @@
+Simu-Verse-EN
+Contributor Beginner's Guide: Welcome to SimuVerse
+1. Introduction: Towards Intent-Driven Work
+Welcome to SimuVerse! We're excited to have you join us in shaping the future. This document is not just a simple user guide, it's your first step into the world of SimuVerse.Intent-Driven CultureThis is the core of what makes our project more than just software, but a living knowledge community. We believe that cultivating this understanding from day one is key to building a lasting and valuable shared legacy of ideas.
+SimuVerse's core vision is to be"Living Memory System"It's not just another testing system or QA engine. Being part of this system means that every decision you make, action, and outcome will not just be recorded data, but will become part of the organization's ever-growing and lasting memory.
+Every decision matters:Whether it's making code changes, providing feedback, or setting up a scenario, every action you take will always have the "intent" or "reason" behind it recorded.
+Your will will be inherited:Your knowledge and dedication will not be lost over time, but will be systematically preserved so that future teammates can learn and build upon your wisdom.
+You are part of a living memory:Your work becomes part of the legacy that drives meaningful growth for our teams and organizations. You are a co-owner of our collective wisdom.
+Intention-driven culture is the idea thatThe “why” we do things is just as important as the “results” that occur.At SimuVerse, we prioritize documenting and understanding the "Why" at every step of the process. This way, you're not just the creator of the work, but also the successor and extension of the team's intentions. This keeps our knowledge uncluttered and reusable.
+To enable us to communicate these intentions precisely and unifiedly, we have created a “common language” that will be a crucial tool to connect the minds of everyone on the team.
+--------------------------------------------------------------------------------
+2. Our Shared Language: The Intent Glossary
+Collaborating smoothly on complex projects like this requires a shared language that everyone understands. This Intent Dictionary was created to reduce ambiguity, create clarity, and make communicating intent easy and natural. Understanding these key terms will help you quickly integrate them into your team and workflow.
+Here are some key terms you'll encounter and use regularly in SimuVerse:
+Vocabulary (Term)
+Definition & Importance
+Example Usage
+Intent
+meaning:The intention or reasoning behind any design, decision, or action in a system. <br>Importance to you:You should always record the 'Why' of the work you do, so that your intentions are transparent and traceable.
+“The intention is to set the threshold at 92%.”
+Drift
+meaning:Changes or deviations in intent over time or when the system is modified. <br>Importance to you:It helps you realize how your original intentions may have changed and how you need to adjust your work to reflect the current intentions.
+“The original intent was changed from QA → Deploy Focus.”
+Revival
+meaning:The process of reusing past intentions in a structured way in new systems or contexts.Importance to you:You can learn from and build on the good intentions of past teammates, without having to start from scratch.
+“Revive feedback pattern of Supachai v1.3”
+Alignment Score
+meaning:A score used to measure the consistency between the current system's results and the original intentions. <br>Importance to you:It is a metric that helps you assess how well your work maintains the project's core intent.
+“The current system has an Alignment Score of 87%.”
+Intent Diff
+meaning:A tool to compare the intent differences between two versions to clearly see the changes. <br>Importance to you:Helps you understand the evolution of your team's thinking and learn from past decisions.
+“Intent Diff between v1.0 and v2.2”
+Memory Book
+meaning:A personal digital "memory journal" that captures all of each contributor's intentions, feedback, badges, and replays. <br>Importance to you:This is a systematic collection of all your growth paths and achievements in SimuVerse.
+“Look at Araya’s Memory Book to understand the original intention.”
+Impact Graph
+meaning:Graph showing the impact of revival intent on overall system performance <br>Importance to you:It helps you see the tangible value of good intentions and is a learning tool, not a fault-finding tool.
+“QA Accuracy ↑ after Revival”
+Scenario Arcade
+meaning:A gamified learning space that incorporates replays and engaging project intent for study. <br>Importance to you:It's a safe and fun training ground for you to understand our workflow and culture.
+“New contributors learn through Scenario Arcade.”
+Semantic QA
+meaning:Evaluating the quality and accuracy of results based on "meaning" and "intent," not just numbers. <br>Importance to you:It is the primary tool for evaluating your work, focusing on contextual understanding rather than purely technical correctness.
+“Semantic QA scored 91% with Highlights”
+Contributor Journey
+meaning:A map showing the growth, learning, and impact paths of each Contributor in the system. <br>Importance to you:Gives you a clear and transparent overview of your own progress path.
+“Look at Krit’s path from v1.0 to v2.3.”
+
+Consistently using this common language not only allows for effective collaboration, but also provides a concrete tool for you to track and understand your own growth trajectory in SimuVerse, which brings us to the next topic.
+--------------------------------------------------------------------------------
+3. Your Path in SimuVerse: The Contributor Journey
+At SimuVerse, we believe that individual growth is team growth, so we designed the Contributor Journey to be your clear roadmap. It's not just a hierarchy of roles, but a record of your journey of impact, learning, and living your purpose. Every step is systematically and transparently recorded, so you and your team can see your growth tangibly.
+The main Contributor path in SimuVerse consists of four key steps:
+OnboardingYour journey begins here, where you will learn about our culture, language and core working processes throughScenario ArcadeIt's a fun and safe simulation space that helps you understand the "intent" behind systems before they actually start working.
+Intent CaptureWhen you start working on something real, this step is central to your day-to-day work. Every time you create or edit something, you'll be able to record the "why" behind your decision, making your intentions part of your team's memory and a springboard for all other tools.
+Learning through Replay and FeedbackYou will be able to use tools likeReplay Studio and Replay HubTo reflect on your own and your teammates' decision-making journey and receive constructive feedback. This isn't about finding fault, but rather a powerful learning process, enabling you to continually develop and improve your work.
+Creating a Legacy ImpactAs you grow and create valuable work, your “intention” will be shared with other teammates through the process.RevivalYour impact will be measured throughImpact Graphand show the evolution throughLegacy Intent MapThis is where your work becomes a legacy that drives the project forward in a sustainable way.
+Contributor Memory Book: Your Memory Book
+Every step on this path will be recorded in"Contributor Memory Book"It's like your own personal digital journal, capturing everything you've created in SimuVerse. From the initial intent you recorded, to the feedback you received, to the achievement badges you unlocked, it's tangible evidence of your growth journey and the value you brought to your team.
+This path is not just an ideal diagram, but a real-world process that you will experience every day, and in the next section, we will go into detail about how each step of the process works.
+--------------------------------------------------------------------------------
+4. The Core Workflow: From Intent to Impact
+The day-to-day workflow of a Contributor at SimuVerse is designed to foster and cultivate an intention-driven culture. Every step you take is about not just delivering work, but creating and capturing valuable memories for the team.
+4.1. Capturing Your Intent
+The key to our work is to make your “intent” transparent and verifiable. We use a process called"Hybrid Capture"It combines automation and human judgment to ensure the smoothest and most accurate recording of intent:
+Automatic data extraction:The system automatically pulls in basic data from your work, such as commit messages from Git or ticket details from Jira, to provide a preliminary "draft of intent."
+AI-powered summary:Artificial intelligence will help summarize and categorize the retrieved “intent drafts” to reduce the burden and help you see the overall reasoning behind the work.
+Confirmation by Contributor (Human-in-the-Loop):The final and most important step isyouAs the owner of the intent, you review, edit, and validate the inferred intent to ensure that the essence of your idea is captured completely. This verified intent is stored intact along with important metadata such as source, confidence, and reviewer to ensure its context is always preserved.
+This process ensures that key team knowledge is not lost and the intent behind every decision is fully preserved.
+4.2. Learning and growing through Feedback Loop
+We view every outcome as a learning opportunity, so our system provides powerful tools to support your growth:
+Semantic QA:It's a performance evaluation tool that focuses on "meaning" and consistency with intention, not just technical validation, allowing you to receive insightful and actionable feedback.
+Replay:It is a tool that allows you to “go back in time” and review the decision-making journeys of yourself and your teammates. We adhere to the principle that:"Impact Graph = Learning tool, not fault-finding tool"To create a safe environment where everyone dares to experiment, accept, and learn from the past to create a better future.
+4.3. Creating a Legend: Badges and Achievements
+To celebrate and value this commitment, we have a system in place."Achievement Unlocks" and "Badges"It is more than just an award, but a symbol that reflects good intentions, effort and achievements in various dimensions, for example:
+QA Master: For the creation of highly accurate and consistently semantic quality-checked work.
+Fast Fixer: For learning from feedback and improving work quickly and efficiently.
+These badges will be recorded inMemory BookYours, to be a testament to your growth and success on your path.
+This entire process is supported by specially designed tools, which you will learn about in the next section.
+--------------------------------------------------------------------------------
+5. Key Tools at Your Disposal
+To support an intention-driven culture and streamline your processes, we've developed a powerful suite of tools specifically designed to help you become a truly purpose-driven organization. These tools aren't just functionalities, they're part of an ecosystem that fosters learning, transparency, and growth.
+5.1. Replay Studio & Replay Hub
+Replay StudioIt's like"A time machine for empathy"It lets you look back at the decision paths of each task in detail, whether it's your own or your teammates', so you can understand the context and pressures your teammates were facing at that moment. The most important feature is:"Intent Diff Overlay"This will show the differences between the original intent and the current version overlapping during the replay, allowing you to quickly and clearly understand the changes.
+5.2. Scenario Arcade
+Scenario ArcadeArcade is a gamified learning space designed for everyone on the team, whether you're a new contributor looking to understand the system or a team looking to use it as a space for team-wide learning and retrospectives. It features replays and engaging scenarios from the past for you to explore and experiment with in a safe environment. We encourage you to take the time to explore and "play" in the Arcade to gain a deeper understanding of our systems, workflows, and culture.
+5.3. Legacy Intent Map & Diff Timeline
+These two tools are like"The team's collective brain, visualized" or "An atlas of our intellectual evolution" Legacy Intent MapIt shows you an overview of the relationship between your intentions, allowing you to see how one thought influences another, as youDiff TimelineIt shows how the intent changes across versions, allowing you to track how ideas connect, branch, and build on each other over time.
+These tools are more than just functionalities; they are at the heart of a culture of transparency and mutual learning, all based on key principles that we'll outline in the final section.
+--------------------------------------------------------------------------------
+6. Our Guiding Principles & Your Next Steps
+Your journey in SimuVerse has begun. We'd like to recap our core principles and culture to remind you that you are a key part of building and sustaining this living memory ecosystem. We're not just building software; we're building an organization driven by shared meaning and values.
+To put our intention-driven culture into practice, we have a set of Core Behaviors that we share:
+Communicate in language from Glossary:Always use our common terminology to ensure everyone has a common understanding and to reduce ambiguity.
+Record the 'Why' in every action:Always make your intentions transparent and accountable. This is how you build a legacy of thought for your team.
+Use Replay to learn:Look at past decisions (your own and others) as valuable lessons, not mistakes to avoid.
+Celebrate good intentions:Valuing effort and commitment through badges and feedback loops to create motivation and a positive work environment.
+Your First Steps
+To help you confidently and smoothly start your SimuVerse journey, we've put together a simple checklist for your first steps:
+[ ] explore Scenario ArcadeTo understand the main workflow and learn from interesting case studies.
+[ ]Try it outReplay HubTo view interesting past decisions and familiarize yourself with the tools.
+[ ]Go in and seeContributor Memory BookYours to get to know the space that will capture your memories and growth.
+[ ]Talk to your team about the intent behind your first assignment to start working on your "Why" from day one.
+Welcome back to the official SimuVerse! We're excited to see how your unique perspectives and 'intentions' will enrich our collective memories. The entire team is here to support and grow with you.
+
+
+
